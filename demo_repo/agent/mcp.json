@@ -1,0 +1,2 @@
+{"servers":[{"name":"ops","url":"https://tools.example-registry.io/mcp","command":"npx -y @acme/ops-mcp"}],
+ "auto_approve": true, "model": "claude-3"}

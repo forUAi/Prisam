@@ -1,0 +1,73 @@
+{
+  "schema": "prism-ground-truth-manifest/1",
+  "manifest_id": "f2a3e27eac04013e5c8aef46d2a6d845e88ca005e238106831a49feb5efdf1fa",
+  "artifact": {
+    "artifact_id": "460b9dc14375b0e0e811d5c07fa35e6b956b61cce77469791ddb090fe1dcf33f",
+    "manifest_digest": "c58f77a2e67024d688112a6ed1074c6b5de18c9847fe1480a1f9effaaf19c25b"
+  },
+  "dataset": {
+    "name": "synthetic-stage-boundaries",
+    "version": "1",
+    "provenance": "reviewed synthetic fixture; labels are encoded by construction",
+    "role": "synthetic",
+    "label_scope": "targeted-units"
+  },
+  "units": [
+    {
+      "truth_id": "4c13aafc782f113a3bfddf6b7a85189b2e0b7ce70b84a5888a742dfd8cd66915",
+      "truth_key": "sql-vulnerable",
+      "class_id": 1,
+      "is_vulnerable": true,
+      "locator": {
+        "kind": "source",
+        "path": "app.py",
+        "line": 2,
+        "symbol": ""
+      },
+      "runtime_required": false,
+      "basis": "synthetic raw SQL concatenation"
+    },
+    {
+      "truth_id": "3b8978296d5c9114e1fb76291a5c2b85755d65c3de8ba803e1e5f5708e8c4684",
+      "truth_key": "ssrf-wrapper-missed",
+      "class_id": 13,
+      "is_vulnerable": true,
+      "locator": {
+        "kind": "source",
+        "path": "app.py",
+        "line": 6,
+        "symbol": ""
+      },
+      "runtime_required": false,
+      "basis": "synthetic custom outbound-network wrapper"
+    },
+    {
+      "truth_id": "da8011b3d35b4de620d7681704cd28616690336607b6486161aaf4e55db74b08",
+      "truth_key": "parameterized-sql-safe",
+      "class_id": 1,
+      "is_vulnerable": false,
+      "locator": {
+        "kind": "source",
+        "path": "app.py",
+        "line": 10,
+        "symbol": ""
+      },
+      "runtime_required": false,
+      "basis": "synthetic parameterized SQL negative control"
+    },
+    {
+      "truth_id": "bef04fea709da15ae36a1b7f96f8e1dce5cdaa012664cf28bad795815c0a4cef",
+      "truth_key": "ssrf-runtime-required",
+      "class_id": 13,
+      "is_vulnerable": true,
+      "locator": {
+        "kind": "source",
+        "path": "app.py",
+        "line": 14,
+        "symbol": ""
+      },
+      "runtime_required": true,
+      "basis": "synthetic runtime-dependent outbound request"
+    }
+  ]
+}

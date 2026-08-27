@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prism-security"
+version = "0.3.0a0"
+description = "PRISM -- a security compiler: repository to security-semantic IR to property graph to 86 class analysis contracts to evidence-tiered findings and a coverage ledger"
+readme = "README.md"
+requires-python = ">=3.10"
+
+# These are REQUIRED, not optional. PRISM previously swallowed the ImportError
+# for each of them and degraded silently: measured recall fell from 100% to
+# 40.5% on the planted fixture with no diagnostic emitted. See
+# SECURITY/THREAT-MODEL.md section 5.
+dependencies = [
+    "tree-sitter-language-pack>=1.14",   # multi-language parsing -> extraction
+    "tree-sitter>=0.25",
+    "sqlglot>=25.0",                     # SQL oracle (prove.prove_sql)
+    "PyYAML>=6.0",                       # YAML config / k8s manifest extraction
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "flask>=3.0", "build>=1.2"]
+
+[project.scripts]
+prism = "prism.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["prism*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q"

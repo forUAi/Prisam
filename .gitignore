@@ -1,0 +1,57 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Fixtures materialized from source embedded in tests
+tests/zero_fixtures/
+tests/edge_fixtures/
+tests/interproc_fixtures/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# PRISM local state and generated reports
+.prism-cache*.json
+.prism-stage/
+.prism-output/
+prism-output/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-wal
+*.db-shm
+*.evidence/
+*.runtime-evidence/
+*.log
+
+# Runtime scratch, evidence captures, and archives
+evidence/runs/
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# Packaging outputs
+build/
+dist/
+*.egg-info/

@@ -1,0 +1,10 @@
+name: build
+on: [pull_request_target]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@main
+      - run: echo "${{ github.event.pull_request.title }}" && npm publish
+        env:
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}

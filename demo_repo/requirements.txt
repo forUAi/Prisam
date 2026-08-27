@@ -1,0 +1,6 @@
+flask==2.0.1
+pyyaml==5.3.1
+requests==2.25.1
+jinja2==3.1.2
+langchain==0.1.0
+anthropic==0.25.0

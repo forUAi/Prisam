@@ -1,0 +1,1 @@
+{"name":"nodesvc","dependencies":{"express":"4.16.0","lodash":"4.17.4","knex":"0.20.0"}}

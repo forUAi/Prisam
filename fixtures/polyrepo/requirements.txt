@@ -1,0 +1,5 @@
+flask==1.0.2
+requests==2.19.1
+pyyaml==3.13
+langchain==0.0.150
+cryptography==2.3

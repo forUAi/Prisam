@@ -1,0 +1,18 @@
+server:
+  port: 8080
+spring:
+  profiles: prod
+debug: true
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+security:
+  ssl:
+    verify: false
+  cors:
+    allowed-origins: "*"
+    allow-credentials: true
+logging:
+  level: DEBUG
